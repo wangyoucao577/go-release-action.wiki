@@ -8,8 +8,6 @@
 - target to `master`
 - describe what problem can be solved and what exactly changed in PR description 
 
-### After
-- execute `git rebase master-prebuilt origin/master` to make sure `wangyoucao577/go-release-action@master-prebuilt` can get latest built image
  
 # Release a new version
 - make sure PR has been merged
