@@ -15,5 +15,5 @@
 - switch to the new branch, update `run.image` in `action.yml` to the image that will be built by latter `create release`, e.g., `image: docker://ghcr.io/wangyoucao577/go-release-action:v1.11`
 - create new release on the release branch via https://github.com/wangyoucao577/go-release-action/releases
 - test the new release after several minutes(wait the docker image building) to make sure it works well 
-- update [README.md](https://github.com/wangyoucao577/go-release-action/blob/master/README.md) on `master` to refer to latest release
+- move `v1` tag to latest release tag
 - Enjoy! 
